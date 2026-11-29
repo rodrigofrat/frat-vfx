@@ -163,8 +163,8 @@
   (C.longos || []).forEach(function (p, i) {
     var b = el('button', 'projeto projeto--longo'); b.type = 'button';
     var c = capa(p.capa, '', 'Vídeo completo'); c.appendChild(selo()); b.appendChild(c);
-    b.appendChild(el('span', 'projeto__info', '<span class="projeto__num">' + num(i) + '</span><span class="projeto__titulo">' + esc(p.titulo) + '</span>' + (p.duracao ? '<span class="projeto__papel">' + esc(p.duracao) + ' · Assistir ao vídeo completo</span>' : '')));
-    b.addEventListener('click', function () { abrirModal({ tipo: 'video', src: p.video, titulo: p.titulo, formato: 'horizontal' }, b); });
+    b.appendChild(el('span', 'projeto__info', '<span class="projeto__num">' + num(i) + '</span><span class="projeto__titulo">' + esc(p.titulo) + '</span>' + (p.duracao ? '<span class="projeto__papel">' + esc(p.duracao) + ' · Assistir ao vídeo completo</span>' : '') + (p.descricao ? '<span class="projeto__descricao">' + esc(p.descricao) + '</span>' : '')));
+    b.addEventListener('click', function () { abrirModal({ tipo: 'video', src: p.video, titulo: p.titulo, legenda: p.descricao, formato: 'horizontal' }, b); });
     ll.appendChild(b);
   });
 

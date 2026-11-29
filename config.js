@@ -71,7 +71,7 @@ window.FRAT_CONFIG = {
 
   // ---------- REELS & SHORTS (vídeos curtos, 9:16) ----------
   longos: [
-    { titulo: "Treino com Victor Big", capa: "https://i.ytimg.com/vi/uuGNCZx9W0Q/hqdefault.jpg", video: "https://youtu.be/uuGNCZx9W0Q", duracao: "47min30s" }
+    { titulo: "Vídeo para Isabella Bertoli (influencer fitness)", descricao: "Responsável por toda a captação e edição do vídeo, da gravação à finalização. Desenvolvi também os motions de curtir, inscrever-se e ativar notificações, a animação do cupom Dark Lab e as demais animações presentes no vídeo.", capa: "https://i.ytimg.com/vi/uuGNCZx9W0Q/maxresdefault.jpg", video: "https://youtu.be/uuGNCZx9W0Q", duracao: "47min30s" }
   ],
 
   shorts: [

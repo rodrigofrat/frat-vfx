@@ -151,6 +151,7 @@ body.modal-aberto .logo-canto{opacity:0;pointer-events:none}
 /* Vídeos longos */
 .grade-longos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:32px;max-width:880px}
 .projeto--longo .capa{aspect-ratio:16/9}
+.projeto__descricao{grid-column:2;margin-top:10px;font-size:16px;line-height:1.6;color:var(--cinza)}
 #lista-longos .capa-img{filter:none}
 #longos-titulo{font-size:clamp(58px,10vw,160px)}
 
