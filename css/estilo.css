@@ -55,7 +55,7 @@ body.modal-aberto .logo-canto{opacity:0;pointer-events:none}
 .card--eu{--w:clamp(180px,20.5vw,320px);z-index:3}
 .card--reels{--w:clamp(120px,13vw,200px);margin-top:84px;z-index:2}
 .card--outros{margin-top:22px;z-index:2}
-.card--longos{--w:clamp(135px,14vw,220px);margin-top:168px;z-index:2}
+.card--longos{--w:clamp(120px,13vw,200px);margin-top:84px;z-index:2}
 .card--longos .card__capa .capa-img{filter:none}
 .card__sway{display:block;transform-origin:50% -20%;animation:balanco var(--d,6s) ease-in-out var(--atraso,0s) infinite alternate}
 @keyframes balanco{from{transform:translateX(-7px) rotate(-1.6deg)}to{transform:translateX(7px) rotate(1.6deg)}}
