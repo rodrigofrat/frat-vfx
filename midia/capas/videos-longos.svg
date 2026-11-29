@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+<rect width="600" height="800" fill="#171717"/>
+<path d="M36 58H564M36 742H564" stroke="#f4d700" stroke-width="2"/>
+<text x="36" y="100" fill="#f4d700" font-family="Arial,sans-serif" font-size="26" font-weight="900" letter-spacing="3">FRAT.VFX</text>
+<text x="36" y="178" fill="#f1efe8" font-family="Arial,sans-serif" font-size="18" letter-spacing="4">EDIÇÃO DE VÍDEO</text>
+<g transform="translate(30 265) rotate(-5 270 170)">
+<rect x="12" y="12" width="516" height="330" rx="18" fill="#f4d700"/>
+<rect x="26" y="26" width="488" height="302" rx="10" fill="#252525"/>
+<path d="M52 59H488M52 296H488" stroke="#f1efe8" stroke-width="2" stroke-dasharray="16 12"/>
+<circle cx="270" cy="177" r="74" fill="#f4d700"/>
+<path d="m249 132 69 45-69 45Z" fill="#171717"/>
+</g>
+<text x="36" y="680" fill="#f1efe8" font-family="Arial,sans-serif" font-size="35" font-weight="700">HISTÓRIAS COMPLETAS.</text>
+<text x="36" y="722" fill="#f4d700" font-family="Arial,sans-serif" font-size="18" letter-spacing="3">16:9 / LONG FORM</text>
+</svg>

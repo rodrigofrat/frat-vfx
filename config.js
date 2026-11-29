@@ -33,6 +33,7 @@ window.FRAT_CONFIG = {
     motion: "midia/capas/motion.jpg",   // frame de um trabalho de motion
     eu:     "midia/capas/eu.jpg",       // sua foto (o site deixa em P&B)
     reels:  "midia/capas/reels.jpg",    // frame de uma edição curta
+    longos: "midia/capas/videos-longos.svg",
     outros: "midia/capas/outros.jpg"    // você operando a câmera
   },
 
@@ -69,6 +70,10 @@ window.FRAT_CONFIG = {
   ],
 
   // ---------- REELS & SHORTS (vídeos curtos, 9:16) ----------
+  longos: [
+    { titulo: "Treino com Victor Big", capa: "https://i.ytimg.com/vi/uuGNCZx9W0Q/hqdefault.jpg", video: "https://youtu.be/uuGNCZx9W0Q", duracao: "47min30s" }
+  ],
+
   shorts: [
     { titulo: "Short 01", capa: "midia/capas/FRAT_VFX_03_Azul_Klein.png", video: "midia/videos/web/short-01.mp4" },
     { titulo: "Short 02", capa: "midia/capas/FRAT_VFX_01_Verde_Acido.png", video: "midia/videos/web/short-02.mp4" },

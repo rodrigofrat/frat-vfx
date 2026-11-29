@@ -55,6 +55,8 @@ body.modal-aberto .logo-canto{opacity:0;pointer-events:none}
 .card--eu{--w:clamp(180px,20.5vw,320px);z-index:3}
 .card--reels{--w:clamp(120px,13vw,200px);margin-top:84px;z-index:2}
 .card--outros{margin-top:22px;z-index:2}
+.card--longos{--w:clamp(135px,14vw,220px);margin-top:128px;z-index:2}
+.card--longos .card__capa .capa-img{filter:none}
 .card__sway{display:block;transform-origin:50% -20%;animation:balanco var(--d,6s) ease-in-out var(--atraso,0s) infinite alternate}
 @keyframes balanco{from{transform:translateX(-7px) rotate(-1.6deg)}to{transform:translateX(7px) rotate(1.6deg)}}
 .card__corpo{position:relative;display:block;background:var(--branco);padding:9px 9px 12px;transform:rotate(var(--r)) translateZ(0);box-shadow:0 1px 0 rgba(0,0,0,.06),0 22px 40px -22px rgba(0,0,0,.55);transition:transform .5s cubic-bezier(.2,.8,.2,1), box-shadow .5s}
@@ -146,6 +148,12 @@ body.modal-aberto .logo-canto{opacity:0;pointer-events:none}
 .projeto__titulo{font-family:var(--display);font-weight:900;font-size:clamp(24px,2.2vw,32px);line-height:1;text-transform:uppercase}
 .projeto__papel{font-size:14px;color:var(--cinza)}
 
+/* Vídeos longos */
+.grade-longos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:32px;max-width:880px}
+.projeto--longo .capa{aspect-ratio:16/9}
+#lista-longos .capa-img{filter:none}
+#longos-titulo{font-size:clamp(58px,10vw,160px)}
+
 /* Shorts */
 .grade-shorts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(44%,210px),1fr));gap:clamp(14px,2vw,26px)}
 .grade-shorts .projeto__info{grid-template-columns:1fr;margin-top:10px}
@@ -203,7 +211,7 @@ body.modal-aberto{overflow:hidden}
   .logo{width:clamp(96px,30vw,150px)}
   .titulo-3d{height:clamp(170px,58vw,340px);font-size:17vw}
   .cards{display:grid;grid-template-columns:1fr 1fr;gap:26px 18px;margin-top:-6px;padding:0 4px 56px;align-items:start}
-  .card,.card--eu,.card--reels{--w:100%;width:100%;margin:0}
+  .card,.card--eu,.card--reels,.card--longos{--w:100%;width:100%;margin:0}
   .card--eu{order:-1;grid-column:1 / -1;width:72%;justify-self:center;margin-bottom:10px}
   .card--motion,.card--outros{margin-top:0}
   .card--reels{margin-top:0}

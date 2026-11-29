@@ -9,9 +9,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/estilo.css?v=20261121c">
-<script src="config.js?v=20261124"></script>
-<script src="js/app.js" defer></script>
+<link rel="stylesheet" href="css/estilo.css?v=20261129">
+<script src="config.js?v=20261129"></script>
+<script src="js/app.js?v=20261129" defer></script>
 </head>
 <body>
 <a class="pular" href="#sobre">Pular para o conteúdo</a>
@@ -53,13 +53,19 @@
         <span class="card__rotulo"><span class="marca-amarela">Eu</span><small>01</small></span>
       </span></span>
     </a>
+    <a class="card card--longos" href="#longos" style="--r:5deg; --d:6.6s; --atraso:-1.6s">
+      <span class="card__sway"><span class="card__corpo">
+        <span class="card__capa" data-capa="longos"></span>
+        <span class="card__rotulo"><span>Vídeos<br>longos</span><small>03</small></span>
+      </span></span>
+    </a>
     <a class="card card--reels" href="#reels" style="--r:-4deg; --d:5.8s; --atraso:-2.1s">
       <span class="card__sway"><span class="card__corpo">
         <span class="card__capa" data-capa="reels">
           <span class="formato">9:16</span>
           <span class="progresso"><span></span></span>
         </span>
-        <span class="card__rotulo"><span>Reels &amp; Shorts</span><small>03</small></span>
+        <span class="card__rotulo"><span>Reels &amp; Shorts</span><small>04</small></span>
       </span></span>
     </a>
     <a class="card card--outros" href="#outros" style="--r:8deg; --d:6.9s; --atraso:-.4s">
@@ -68,7 +74,7 @@
           <span class="claquete"></span>
           <span class="rec">REC</span>
         </span>
-        <span class="card__rotulo"><span>Outros</span><small>04</small></span>
+        <span class="card__rotulo"><span>Outros</span><small>05</small></span>
       </span></span>
     </a>
   </nav>
@@ -107,9 +113,17 @@
     <div class="grade-motion" id="lista-motion"></div>
   </section>
 
+  <section id="longos" class="galeria" data-tema="claro" aria-labelledby="longos-titulo">
+    <header class="sec-cab">
+      <p class="sec-eyebrow"><span>03</span> Edições de longa duração</p>
+      <h2 class="sec-titulo" id="longos-titulo" data-alterna>Vídeos longos</h2>
+    </header>
+    <div class="grade-longos" id="lista-longos"></div>
+  </section>
+
   <section id="reels" class="galeria galeria--escura" data-tema="escuro" aria-labelledby="reels-titulo">
     <header class="sec-cab">
-      <p class="sec-eyebrow"><span>03</span> Vídeos curtos que editei</p>
+      <p class="sec-eyebrow"><span>04</span> Vídeos curtos que editei</p>
       <h2 class="sec-titulo" id="reels-titulo" data-alterna>Reels &amp; Shorts</h2>
     </header>
     <div class="grade-shorts" id="lista-shorts"></div>
@@ -117,14 +131,14 @@
 
   <section id="outros" class="galeria" data-tema="claro" aria-labelledby="outros-titulo">
     <header class="sec-cab">
-      <p class="sec-eyebrow"><span>04</span> Bastidores de gravação</p>
+      <p class="sec-eyebrow"><span>05</span> Bastidores de gravação</p>
       <h2 class="sec-titulo" id="outros-titulo" data-alterna>Outros</h2>
     </header>
     <div class="grade-outros" id="lista-outros"></div>
   </section>
 
   <section id="contato" class="contato" data-tema="amarelo" aria-labelledby="contato-titulo">
-    <p class="sec-eyebrow"><span>05</span> Contato</p>
+    <p class="sec-eyebrow"><span>06</span> Contato</p>
     <h2 class="contato__titulo" id="contato-titulo">Vamos fazer um vídeo?</h2>
     <div class="contato__acoes">
       <a class="contato__email" id="email-link" href="mailto:"></a>
