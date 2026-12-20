@@ -75,7 +75,7 @@ window.FRAT_CONFIG = {
   ],
 
   shorts: [
-    { objetivo: "divulgacao", titulo: "Vem aí o TikTok LIVE Fest", papel: "Vídeo para a Agência DP anunciando o início do TikTok LIVE Fest.", capa: "midia/capas/FRAT_VFX_03_Azul_Klein.png", video: "midia/videos/web/short-01.mp4" },
+    { objetivo: "didatico", titulo: "Vem aí o TikTok LIVE Fest", papel: "Vídeo para a Agência DP anunciando o início do TikTok LIVE Fest.", capa: "midia/capas/FRAT_VFX_03_Azul_Klein.png", video: "midia/videos/web/short-01.mp4" },
     { objetivo: "conversao", titulo: "Como funciona a agência", papel: "Vídeo para atrair novos clientes, mostrando como a agência funciona e os benefícios de fazer parte dela.", capa: "midia/capas/FRAT_VFX_01_Verde_Acido.png", video: "midia/videos/web/short-02.mp4" },
     { objetivo: "didatico", titulo: "Bônus de batalha do LIVE Fest", papel: "Vídeo explicativo para ajudar os streamers da Agência NP a usar o bônus de batalha durante o LIVE Fest.", capa: "midia/capas/FRAT_VFX_04_Rosa_Chiclete.png", video: "midia/videos/web/short-03-bonus-batalha.mp4" },
     { objetivo: "autoral", titulo: "Gym Frat — Treino de upper", papel: "Registro da minha rotina de treino para meu perfil fitness, com cortes dinâmicos e elementos 3D integrados às cenas.", capa: "midia/capas/FRAT_VFX_06_Roxo_Ultravioleta.png", video: "midia/videos/web/gym-frat-upper.mp4", formato: "horizontal" }

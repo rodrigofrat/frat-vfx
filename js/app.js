@@ -153,7 +153,6 @@
   var objetivosProjetos = {
     didatico: 'Didático e explicativo',
     conversao: 'Captação de clientes',
-    divulgacao: 'Divulgação de eventos',
     autoral: 'Rotina e conteúdo autoral'
   };
 
