@@ -150,14 +150,42 @@
   function num(i) { return (i + 1 < 10 ? '0' : '') + (i + 1); }
   function selo() { return el('span', 'selo-play', '<span class="icone-play"></span>'); }
 
-  var lm = $('#lista-motion');
-  (C.motion || []).forEach(function (p, i) {
-    var b = el('button', 'projeto projeto--vertical'); b.type = 'button';
-    var c = capa(p.capa, '', 'Capa a adicionar'); c.appendChild(selo()); b.appendChild(c);
-    b.appendChild(el('span', 'projeto__info', '<span class="projeto__num">' + num(i) + '</span><span class="projeto__titulo">' + esc(p.titulo) + '</span>' + (p.papel ? '<span class="projeto__papel">' + esc(p.papel) + '</span>' : '')));
-    b.addEventListener('click', function () { abrirModal({ tipo: 'video', src: p.video, titulo: p.titulo, legenda: p.papel, formato: 'horizontal' }, b); });
-    lm.appendChild(b);
-  });
+  var objetivosProjetos = {
+    didatico: 'Didático e explicativo',
+    conversao: 'Captação de clientes',
+    divulgacao: 'Divulgação de eventos',
+    autoral: 'Rotina e conteúdo autoral'
+  };
+
+  function montarProjetos(lista, projetos, classeGrade, formatoPadrao) {
+    var grades = Object.create(null);
+    projetos.forEach(function (p) {
+      var objetivo = Object.prototype.hasOwnProperty.call(objetivosProjetos, p.objetivo) ? p.objetivo : 'outros';
+      if (!grades[objetivo]) {
+        var secao = el('section', 'grupo-projetos');
+        var titulo = el('h3', 'grupo-projetos__titulo');
+        titulo.textContent = objetivosProjetos[objetivo] || 'Outros projetos';
+        grades[objetivo] = el('div', classeGrade);
+        secao.appendChild(titulo);
+        secao.appendChild(grades[objetivo]);
+        lista.appendChild(secao);
+      }
+      var b = el('button', 'projeto projeto--vertical'); b.type = 'button';
+      var c = capa(p.capa, '', 'Capa a adicionar');
+      c.appendChild(selo());
+      b.appendChild(c);
+      var descricao = p.papel || p.legenda;
+      var info = '<span class="projeto__titulo">' + esc(p.titulo) + '</span>';
+      if (descricao) info += '<span class="projeto__papel">' + esc(descricao) + '</span>';
+      b.appendChild(el('span', 'projeto__info', info));
+      b.addEventListener('click', function () {
+        abrirModal({ tipo: 'video', src: p.video, titulo: p.titulo, legenda: descricao, formato: p.formato || formatoPadrao }, b);
+      });
+      grades[objetivo].appendChild(b);
+    });
+  }
+
+  montarProjetos($('#lista-motion'), C.motion || [], 'grade-motion', 'horizontal');
 
   var ll = $('#lista-longos');
   (C.longos || []).forEach(function (p, i) {
@@ -168,14 +196,7 @@
     ll.appendChild(b);
   });
 
-  var ls = $('#lista-shorts');
-  (C.shorts || []).forEach(function (p, i) {
-    var b = el('button', 'projeto projeto--vertical'); b.type = 'button';
-    var c = capa(p.capa, '', 'Capa a adicionar'); c.appendChild(selo()); b.appendChild(c);
-    b.appendChild(el('span', 'projeto__info', '<span class="projeto__num">' + num(i) + '</span><span class="projeto__titulo">' + esc(p.titulo) + '</span>'));
-    b.addEventListener('click', function () { abrirModal({ tipo: 'video', src: p.video, titulo: p.titulo, legenda: p.legenda, formato: 'vertical' }, b); });
-    ls.appendChild(b);
-  });
+  montarProjetos($('#lista-shorts'), C.shorts || [], 'grade-shorts', 'vertical');
 
   var lo = $('#lista-outros');
   (C.outros || []).forEach(function (p, i) {

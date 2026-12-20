@@ -61,12 +61,12 @@ window.FRAT_CONFIG = {
   // Para adicionar um projeto, copie um bloco { ... }, cole no fim e edite.
   // "papel" é opcional — deixe "" para não mostrar descrição.
   motion: [
-    { titulo: "Ayurveda — os três doshas", papel: "Animação 2D para uma médica, apresentando Vata, Pitta e Kapha em um conteúdo educativo sobre Ayurveda.", capa: "midia/capas/motion-01-editorial.svg?v=2", video: "midia/videos/web/motion-01.mp4" },
-    { titulo: "Aquecimento do LIVE Fest", papel: "Motion design para a Agência NP, explicando missões, pontuação e bônus do aquecimento do LIVE Fest.", capa: "midia/capas/motion-02-editorial.svg?v=2", video: "midia/videos/web/motion-02.mp4" },
-    { titulo: "Hall da Fama", papel: "Animação para a Agência NP, apresentando o Hall da Fama, seus critérios de participação e premiações para criadores.", capa: "midia/capas/motion-03-editorial.svg?v=2", video: "midia/videos/web/motion-03.mp4" },
-    { titulo: "Iluminação para lives", papel: "Motion educativo para a Agência NP, demonstrando luz principal, preenchimento, rebatedor e iluminação de cenário.", capa: "midia/capas/motion-04-editorial.svg?v=2", video: "midia/videos/web/motion-04.mp4" },
-    { titulo: "Superliga do LIVE Fest", papel: "Animação 2D para a Odoya, explicando as etapas da Superliga, a pontuação e os bônus da campanha do LIVE Fest.", capa: "midia/capas/motion-05-editorial.svg?v=2", video: "midia/videos/web/motion-05.mp4" },
-    { titulo: "Quando a cobrança não acaba", papel: "Motion 2D para Daiane Santos, com um conteúdo sobre autocobrança no dia a dia, responsabilidades e a dificuldade de reconhecer o próprio esforço.", capa: "midia/capas/motion-06-editorial.svg?v=2", video: "midia/videos/web/motion-06.mp4" }
+    { objetivo: "didatico", titulo: "Ayurveda — os três doshas", papel: "Animação 2D para uma médica, apresentando Vata, Pitta e Kapha em um conteúdo educativo sobre Ayurveda.", capa: "midia/capas/motion-01-editorial.svg?v=2", video: "midia/videos/web/motion-01.mp4" },
+    { objetivo: "didatico", titulo: "Aquecimento do LIVE Fest", papel: "Motion design para a Agência NP, explicando missões, pontuação e bônus do aquecimento do LIVE Fest.", capa: "midia/capas/motion-02-editorial.svg?v=2", video: "midia/videos/web/motion-02.mp4" },
+    { objetivo: "didatico", titulo: "Hall da Fama", papel: "Animação para a Agência NP, apresentando o Hall da Fama, seus critérios de participação e premiações para criadores.", capa: "midia/capas/motion-03-editorial.svg?v=2", video: "midia/videos/web/motion-03.mp4" },
+    { objetivo: "didatico", titulo: "Iluminação para lives", papel: "Motion educativo para a Agência NP, demonstrando luz principal, preenchimento, rebatedor e iluminação de cenário.", capa: "midia/capas/motion-04-editorial.svg?v=2", video: "midia/videos/web/motion-04.mp4" },
+    { objetivo: "didatico", titulo: "Superliga do LIVE Fest", papel: "Animação 2D para a Odoya, explicando as etapas da Superliga, a pontuação e os bônus da campanha do LIVE Fest.", capa: "midia/capas/motion-05-editorial.svg?v=2", video: "midia/videos/web/motion-05.mp4" },
+    { objetivo: "conversao", titulo: "Quando a cobrança não acaba", papel: "Motion 2D para Daiane Santos sobre autocobrança, criado para gerar identificação com o tema e ajudar a atrair novos clientes.", capa: "midia/capas/motion-06-editorial.svg?v=2", video: "midia/videos/web/motion-06.mp4" }
   ],
 
   // ---------- REELS & SHORTS (vídeos curtos, 9:16) ----------
@@ -75,9 +75,10 @@ window.FRAT_CONFIG = {
   ],
 
   shorts: [
-    { titulo: "Short 01", capa: "midia/capas/FRAT_VFX_03_Azul_Klein.png", video: "midia/videos/web/short-01.mp4" },
-    { titulo: "Short 02", capa: "midia/capas/FRAT_VFX_01_Verde_Acido.png", video: "midia/videos/web/short-02.mp4" },
-    { titulo: "Short 03", capa: "midia/capas/FRAT_VFX_04_Rosa_Chiclete.png", video: "midia/videos/web/short-03-bonus-batalha.mp4" }
+    { objetivo: "divulgacao", titulo: "Vem aí o TikTok LIVE Fest", papel: "Vídeo para a Agência DP anunciando o início do TikTok LIVE Fest.", capa: "midia/capas/FRAT_VFX_03_Azul_Klein.png", video: "midia/videos/web/short-01.mp4" },
+    { objetivo: "conversao", titulo: "Como funciona a agência", papel: "Vídeo para atrair novos clientes, mostrando como a agência funciona e os benefícios de fazer parte dela.", capa: "midia/capas/FRAT_VFX_01_Verde_Acido.png", video: "midia/videos/web/short-02.mp4" },
+    { objetivo: "didatico", titulo: "Bônus de batalha do LIVE Fest", papel: "Vídeo explicativo para ajudar os streamers da Agência NP a usar o bônus de batalha durante o LIVE Fest.", capa: "midia/capas/FRAT_VFX_04_Rosa_Chiclete.png", video: "midia/videos/web/short-03-bonus-batalha.mp4" },
+    { objetivo: "autoral", titulo: "Gym Frat — Treino de upper", papel: "Registro da minha rotina de treino para meu perfil fitness, com cortes dinâmicos e elementos 3D integrados às cenas.", capa: "midia/capas/FRAT_VFX_06_Roxo_Ultravioleta.png", video: "midia/videos/web/gym-frat-upper.mp4", formato: "horizontal" }
   ],
 
   // ---------- OUTROS — Bastidores de gravação ----------

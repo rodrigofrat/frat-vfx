@@ -132,6 +132,14 @@ body.modal-aberto .logo-canto{opacity:0;pointer-events:none}
 .ferramenta__icone img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--tinta)}
 .ferramenta__icone.tem-icone{border-color:transparent}
 
+/* Projetos por objetivo */
+.grupos-projetos{display:grid;gap:clamp(42px,6vw,92px)}
+.grupo-projetos{min-width:0;border-top:1px solid currentColor;padding-top:clamp(16px,2vw,30px)}
+.grupo-projetos__titulo{margin:0 0 clamp(18px,2vw,30px);font-family:var(--display);font-size:clamp(25px,3vw,46px);line-height:1;text-transform:uppercase}
+.grupo-projetos .projeto__info{grid-template-columns:1fr;gap:6px}
+.grupo-projetos .projeto__papel{line-height:1.5}
+.galeria--escura .grupo-projetos .projeto__papel{color:var(--cinza-claro)}
+
 /* Motion */
 .grade-motion{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:clamp(28px,3vw,44px) clamp(18px,2.4vw,32px)}
 .projeto{display:block;width:100%;text-align:left;background:none;border:0;padding:0;cursor:pointer;color:inherit}
