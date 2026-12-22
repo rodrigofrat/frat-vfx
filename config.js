@@ -61,6 +61,7 @@ window.FRAT_CONFIG = {
   // Para adicionar um projeto, copie um bloco { ... }, cole no fim e edite.
   // "papel" é opcional — deixe "" para não mostrar descrição.
   motion: [
+    { objetivo: "didatico", titulo: "Programa Estrelas — Agência NP", papel: "Animação 2D desenvolvida para a Agência NP, apresentando o Programa Estrelas, seus benefícios e premiações para criadores.", capa: "midia/capas/motion-07-editorial.svg", video: "midia/videos/web/programa-estrelas.mp4", formato: "vertical" },
     { objetivo: "didatico", titulo: "Ayurveda — os três doshas", papel: "Animação 2D para uma médica, apresentando Vata, Pitta e Kapha em um conteúdo educativo sobre Ayurveda.", capa: "midia/capas/motion-01-editorial.svg?v=2", video: "midia/videos/web/motion-01.mp4" },
     { objetivo: "didatico", titulo: "Aquecimento do LIVE Fest", papel: "Motion design para a Agência NP, explicando missões, pontuação e bônus do aquecimento do LIVE Fest.", capa: "midia/capas/motion-02-editorial.svg?v=2", video: "midia/videos/web/motion-02.mp4" },
     { objetivo: "didatico", titulo: "Hall da Fama", papel: "Animação para a Agência NP, apresentando o Hall da Fama, seus critérios de participação e premiações para criadores.", capa: "midia/capas/motion-03-editorial.svg?v=2", video: "midia/videos/web/motion-03.mp4" },

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="960" viewBox="0 0 540 960">
+  <defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#f9f4ff" opacity=".15"/></pattern>
+  <g id="star"><path d="M0 -151 44 -47 157 -38 71 37 98 146 0 87 -98 146 -71 37 -157 -38 -44 -47Z"/></g></defs>
+  <rect width="540" height="960" fill="#4721aa"/><rect width="540" height="960" fill="url(#dots)"/>
+  <path d="M35 42H505M35 102H505" stroke="#faf4ff" stroke-width="1.5"/>
+  <text x="35" y="81" fill="#faf4ff" font-family="Arial,sans-serif" font-size="30" font-weight="800" letter-spacing="1">AGÊNCIA NP</text>
+  <text x="505" y="79" text-anchor="end" fill="#faf4ff" font-family="Arial,sans-serif" font-size="17">07</text>
+  <text fill="#faf4ff" font-family="Arial,sans-serif" font-weight="900" font-size="74" letter-spacing="-4"><tspan x="35" y="210">PROGRAMA</tspan><tspan x="35" y="294">ESTRELAS</tspan></text>
+  <g transform="translate(270 603)">
+    <circle r="198" fill="none" stroke="#baa6ff" stroke-width="1.5" stroke-dasharray="4 8"/>
+    <ellipse rx="216" ry="57" transform="rotate(-27)" fill="none" stroke="#baa6ff" stroke-width="2"/>
+    <use href="#star" transform="translate(9 14) rotate(-11)" fill="#25165e"/>
+    <use href="#star" transform="rotate(-11)" fill="#ffdf69" stroke="#fff4c8" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M-79 -61 25 -32 78 77" stroke="#e48b30" fill="none" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+    <path d="M162 -152l8 24 24 8-24 8-8 24-8-24-24-8 24-8Z" fill="#faf4ff"/>
+    <path d="M-187 104l6 18 18 6-18 6-6 18-6-18-18-6 18-6Z" fill="#faf4ff"/>
+    <circle cx="177" cy="86" r="7" fill="#ff9fd0"/>
+  </g>
+  <path d="M35 863H505" stroke="#faf4ff" stroke-width="1.5"/>
+  <text x="115" y="901" fill="#faf4ff" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1">CRIADORES / PREMIAÇÕES</text>
+  <text x="115" y="939" fill="#faf4ff" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">FRAT.VFX</text>
+  <text x="505" y="939" text-anchor="end" fill="#faf4ff" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">MOTION DESIGN</text>
+</svg>
