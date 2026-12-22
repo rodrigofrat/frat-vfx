@@ -53,8 +53,42 @@
     var v = document.createElement('video');
     v.controls = true; v.autoplay = true; v.playsInline = true; v.preload = 'auto';
     v.setAttribute('aria-label', titulo || 'Vídeo');
-    v.addEventListener('error', function () { if (v.parentNode) v.parentNode.replaceChild(aviso(src), v); });
-    v.src = src;
+    v.addEventListener('error', function () { if (v._limparPartes) v._limparPartes(); if (v.parentNode) v.parentNode.replaceChild(Array.isArray(src) ? el('div', 'aviso', '<strong>Não foi possível reproduzir o vídeo.</strong>') : aviso(src), v); });
+    if (Array.isArray(src)) {
+      // Os arquivos maiores são armazenados em partes binárias e montados
+      // somente quando o visitante abre o vídeo, sem nova conversão.
+      var controller = new AbortController(), objectUrl = null;
+      var carregando = el('div', 'aviso', '<strong>Carregando vídeo em Full HD…</strong>');
+      carregando.setAttribute('role', 'status');
+      v.hidden = true; v.style.display = 'none';
+      v._limparPartes = function () {
+        controller.abort();
+        if (objectUrl) { URL.revokeObjectURL(objectUrl); objectUrl = null; }
+        carregando.remove();
+      };
+      Promise.resolve().then(function () {
+        if (!v.isConnected || controller.signal.aborted) return;
+        v.parentNode.appendChild(carregando);
+        return Promise.all(src.map(function (parte) {
+          return fetch(parte, { signal: controller.signal }).then(function (r) {
+            if (!r.ok) throw new Error('Falha ao carregar vídeo');
+            return r.arrayBuffer();
+          });
+        })).then(function (partes) {
+          if (!v.isConnected || controller.signal.aborted) return;
+          objectUrl = URL.createObjectURL(new Blob(partes, { type: 'video/mp4' }));
+          v.src = objectUrl;
+          v.hidden = false; v.style.display = '';
+          carregando.remove();
+          v.play().catch(function () {});
+        }).catch(function (e) {
+          if (controller.signal.aborted || !v.isConnected) return;
+          carregando.textContent = 'Não foi possível carregar o vídeo. Feche e abra novamente para tentar outra vez.';
+        });
+      });
+    } else {
+      v.src = src;
+    }
     return v;
   }
 
@@ -94,7 +128,7 @@
   }
   function fecharModal() {
     if (modal.hidden) return;
-    palco.querySelectorAll('video').forEach(function (v) { v.pause(); v.removeAttribute('src'); v.load(); });
+    palco.querySelectorAll('video').forEach(function (v) { v.pause(); v.removeAttribute('src'); v.load(); if (v._limparPartes) v._limparPartes(); });
     palco.innerHTML = '';
     modal.hidden = true;
     document.body.classList.remove('modal-aberto');
