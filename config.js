@@ -63,7 +63,7 @@ window.FRAT_CONFIG = {
   motion: [
     { objetivo: "didatico", titulo: "Programa Estrelas — Agência NP", papel: "Animação 2D desenvolvida para a Agência NP, apresentando o Programa Estrelas, seus benefícios e premiações para criadores.", capa: "midia/capas/motion-07-editorial.svg", video: "midia/videos/web/programa-estrelas.mp4", formato: "vertical" },
     { objetivo: "didatico", titulo: "Ayurveda — os três doshas", papel: "Animação 2D para uma médica, apresentando Vata, Pitta e Kapha em um conteúdo educativo sobre Ayurveda.", capa: "midia/capas/motion-01-editorial.svg?v=2", video: "midia/videos/web/motion-01.mp4" },
-    { objetivo: "didatico", titulo: "Aquecimento do LIVE Fest", papel: "Motion design para a Agência NP, explicando missões, pontuação e bônus do aquecimento do LIVE Fest.", capa: "midia/capas/motion-02-editorial.svg?v=2", video: "midia/videos/web/motion-02.mp4" },
+    { objetivo: "didatico", titulo: "Dicas de canto — Respiração", papel: "Motion 2D para uma escola de música, com dicas de respiração para ajudar os alunos a desenvolver a técnica vocal.", capa: "midia/capas/motion-02-editorial.svg?v=3", video: "midia/videos/web/dicas-canto-respiracao.mp4" },
     { objetivo: "didatico", titulo: "Superliga do LIVE Fest", papel: "Animação 2D para a Odoya, explicando as etapas da Superliga, a pontuação e os bônus da campanha do LIVE Fest.", capa: "midia/capas/motion-05-editorial.svg?v=2", video: "midia/videos/web/motion-05.mp4" },
     { objetivo: "conversao", titulo: "Quando a cobrança não acaba", papel: "Motion 2D para Daiane Santos sobre autocobrança, criado para gerar identificação com o tema e ajudar a atrair novos clientes.", capa: "midia/capas/motion-06-editorial.svg?v=2", video: "midia/videos/web/motion-06.mp4" }
   ],
